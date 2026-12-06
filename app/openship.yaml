@@ -20,3 +20,7 @@ platforms: [android, ios]
 
 site:
   language: zh-TW
+
+android:
+  # 依 CPU 架構分開打包 APK（ML Kit 的原生程式庫很大，分開後每個 APK 小很多）
+  split_per_abi: true
