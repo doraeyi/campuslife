@@ -17,3 +17,5 @@ jobs:
       app-dir: app
       flutter-version: 3.44.4
       publish: false
+    # 用跟正式發布一樣的金鑰簽 APK，確認簽名設定沒問題（從 fork 來的 PR 拿不到 secrets，會改用 debug key）
+    secrets: inherit
