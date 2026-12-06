@@ -12,6 +12,8 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        // flutter_local_notifications 用到較新的 Java 時間 API，舊版 Android 要靠 desugaring 補上
+        isCoreLibraryDesugaringEnabled = true
     }
 
     defaultConfig {
@@ -51,4 +53,5 @@ dependencies {
     // 模型，中文字幾乎全部辨識不到。版本要跟外掛 android/build.gradle
     // 裡宣告的 text-recognition 版本一致（16.0.1），避免版本衝突。
     implementation("com.google.mlkit:text-recognition-chinese:16.0.1")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
