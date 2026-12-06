@@ -1,0 +1,22 @@
+# OpenShip 設定：推 v 開頭的 tag 時，.github/workflows/release.yml 會讀這裡的資料，
+# 編出 Android APK 與 iOS IPA，並產生 SideStore 來源與下載頁。
+app:
+  name: YiWallet
+  # iOS 與 Android 的 id 本來就不同，照原生專案填
+  bundle_id: com.campuslife.app
+  android_package: com.campuslife.campuslife
+  developer: doraeyi
+  subtitle: 班表與記帳
+  description: |
+    看班表、記帳的手機 App。拍下班表照片就能自動辨識自己和同事的班，
+    也有記帳、信用卡、電子發票與好友班表等功能。
+  icon: assets/images/app_icon.png
+  screenshots: []
+  tint_color: "#3B82F6"
+  min_ios_version: "15.5"
+
+# 文字辨識套件不支援網頁版，先只發 Android 與 iOS
+platforms: [android, ios]
+
+site:
+  language: zh-TW
