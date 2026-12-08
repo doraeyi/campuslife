@@ -26,7 +26,8 @@ android:
   split_per_abi: true
 
 ios:
-  # 開發者簽名模式：由開發者電腦的 OpenShip 簽名站每週簽好，iPhone 在下載頁直接安裝
+  # 開發者簽名模式：由開發者電腦的 OpenShip 簽名站每週簽好。
+  # 每支 iPhone 第一次在簽名站接線安裝，之後在下載頁按「直接安裝／更新」
   developer_signing:
     team_id: RWD4KVDJ24
     udid_service: https://yiwallet-udid.doraeyi.workers.dev
