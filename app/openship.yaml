@@ -24,3 +24,9 @@ site:
 android:
   # 依 CPU 架構分開打包 APK（ML Kit 的原生程式庫很大，分開後每個 APK 小很多）
   split_per_abi: true
+
+ios:
+  # 開發者簽名模式：由開發者電腦的 OpenShip 簽名站每週簽好，iPhone 在下載頁直接安裝
+  developer_signing:
+    team_id: RWD4KVDJ24
+    udid_service: https://yiwallet-udid.doraeyi.workers.dev
