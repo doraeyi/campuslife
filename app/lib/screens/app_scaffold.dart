@@ -1,15 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:openship_update/openship_update.dart';
 
 import '../models/card_model.dart';
 import '../models/transaction.dart';
 import '../services/api_client.dart';
+import '../services/notification_service.dart';
 import 'add_transaction_sheet.dart';
 
 // ── Design constants ──────────────────────────────────────────────────────────
 const _kActive   = Color(0xFFFBBF24);
 const _kInactive = Color(0xFFBDBDBD);
+
+// OpenShip 產生的下載頁，iPhone 版從這裡檢查有沒有新版或新的簽名
+const _kDownloadPage = 'https://doraeyi.github.io/campuslife/';
 
 // ── Destination definitions ───────────────────────────────────────────────────
 typedef _Dest = ({IconData icon, String label, String path});
@@ -34,9 +39,26 @@ class AppScaffold extends HookConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final location = GoRouterState.of(context).matchedLocation;
 
+    final bottomPadding = MediaQuery.of(context).padding.bottom;
+
     return Scaffold(
       extendBody: true,
-      body: child,
+      body: Stack(
+        children: [
+          child,
+          // 浮在底部導覽列上方；沒有更新時不佔空間
+          Positioned(
+            left: 16,
+            right: 16,
+            bottom: 64 + bottomPadding + 20 + 8,
+            child: OpenShipUpdateBanner(
+              pageUrl: _kDownloadPage,
+              onStatus: (status) => NotificationService()
+                  .scheduleSignatureReminder(status.expiresAt),
+            ),
+          ),
+        ],
+      ),
       bottomNavigationBar: _FloatingPillNav(
         location: location,
         onNavigate: context.go,

@@ -488,6 +488,15 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
+  openship_update:
+    dependency: "direct main"
+    description:
+      path: "packages/openship_update"
+      ref: main
+      resolved-ref: "070677928c3067e44c7f48ff87b951d7e670b7fb"
+      url: "https://github.com/doraeyi/openship.git"
+    source: git
+    version: "0.0.0"
   package_info_plus:
     dependency: "direct main"
     description:
