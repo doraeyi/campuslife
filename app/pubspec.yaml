@@ -26,11 +26,7 @@ dependencies:
   file_picker: ^8.1.4
   google_mlkit_text_recognition: ^0.14.0
   # 用 OpenShip 開發者簽名裝的 iPhone：簽名快到期或有新版時在 App 裡提醒更新
-  openship_update:
-    git:
-      url: https://github.com/doraeyi/openship.git
-      path: packages/openship_update
-      ref: main
+  openship_update: ^0.1.0
 
 dev_dependencies:
   flutter_test:
