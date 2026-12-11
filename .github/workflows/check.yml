@@ -11,9 +11,9 @@ permissions:
 
 jobs:
   build:
-    uses: doraeyi/openship/.github/workflows/release.yml@v0
+    uses: doraeyi/navetta/.github/workflows/release.yml@v0
     with:
-      openship-ref: v0
+      navetta-ref: v0
       app-dir: app
       flutter-version: 3.44.4
       publish: false

@@ -1,4 +1,4 @@
-# OpenShip 設定：推 v 開頭的 tag 時，.github/workflows/release.yml 會讀這裡的資料，
+# Navetta 設定：推 v 開頭的 tag 時，.github/workflows/release.yml 會讀這裡的資料，
 # 編出 Android APK 與 iOS IPA，並產生 SideStore 來源與下載頁。
 app:
   name: YiWallet
@@ -26,7 +26,7 @@ android:
   split_per_abi: true
 
 ios:
-  # 開發者簽名模式：由開發者電腦的 OpenShip 簽名站每週簽好。
+  # 開發者簽名模式：由開發者電腦的 Navetta 簽名站每週簽好。
   # 每支 iPhone 第一次在簽名站接線安裝，之後在下載頁按「直接安裝／更新」
   developer_signing:
     team_id: RWD4KVDJ24

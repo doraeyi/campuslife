@@ -1,7 +1,7 @@
 # 推 v 開頭的 tag 就發布：Android APK、iOS（SideStore）與下載頁。
 #   git tag v0.2.0
 #   git push origin v0.2.0
-# 設定在 app/openship.yaml。codemagic.yaml 的 iOS 編譯不受影響。
+# 設定在 app/navetta.yaml。codemagic.yaml 的 iOS 編譯不受影響。
 name: Release
 
 on:
@@ -19,9 +19,9 @@ concurrency:
 
 jobs:
   release:
-    uses: doraeyi/openship/.github/workflows/release.yml@v0
+    uses: doraeyi/navetta/.github/workflows/release.yml@v0
     with:
-      openship-ref: v0
+      navetta-ref: v0
       app-dir: app
       # 跟本機一樣的 Flutter 版本；新版 stable 要求更高的 Gradle／AGP，升級時一起改
       flutter-version: 3.44.4
