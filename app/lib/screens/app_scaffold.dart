@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
-import 'package:openship_update/openship_update.dart';
+import 'package:navetta_update/navetta_update.dart';
 
 import '../models/card_model.dart';
 import '../models/transaction.dart';
@@ -13,7 +13,7 @@ import 'add_transaction_sheet.dart';
 const _kActive   = Color(0xFFFBBF24);
 const _kInactive = Color(0xFFBDBDBD);
 
-// OpenShip 產生的下載頁，iPhone 版從這裡檢查有沒有新版或新的簽名
+// Navetta 產生的下載頁，iPhone 版從這裡檢查有沒有新版或新的簽名
 const _kDownloadPage = 'https://doraeyi.github.io/campuslife/';
 
 // ── Destination definitions ───────────────────────────────────────────────────
@@ -51,7 +51,7 @@ class AppScaffold extends HookConsumerWidget {
             left: 16,
             right: 16,
             bottom: 64 + bottomPadding + 20 + 8,
-            child: OpenShipUpdateBanner(
+            child: NavettaUpdateBanner(
               pageUrl: _kDownloadPage,
               onStatus: (status) => NotificationService()
                   .scheduleSignatureReminder(status.expiresAt),

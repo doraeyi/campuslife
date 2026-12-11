@@ -168,7 +168,7 @@ class NotificationService {
 
   static const _signatureReminderId = 900001;
 
-  // iPhone 用 OpenShip 開發者簽名裝的版本 7 天到期：到期前一天晚上 8 點提醒打開 App 更新。
+  // iPhone 用 Navetta 開發者簽名裝的版本 7 天到期：到期前一天晚上 8 點提醒打開 App 更新。
   // 同一個 id 重排會取代舊的，所以更新後新的到期日會自動換上去。
   // 沒有到期日（Android、App Store 版、這次沒讀到）就不動，避免沒網路時把提醒取消掉。
   Future<void> scheduleSignatureReminder(DateTime? expiresAt) async {

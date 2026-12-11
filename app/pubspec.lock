@@ -488,11 +488,11 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
-  openship_update:
+  navetta_update:
     dependency: "direct main"
     description:
-      name: openship_update
-      sha256: "37f817b8db594bd6e5514f7ec507f126709af9b3420af3d13b065e586c6db30d"
+      name: navetta_update
+      sha256: "8f76efcd4c007661b762f0532f5314153703ac2977a20695191b455f01758719"
       url: "https://pub.dev"
     source: hosted
     version: "0.1.0"
